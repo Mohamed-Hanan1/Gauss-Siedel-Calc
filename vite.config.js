@@ -3,7 +3,9 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/YOUR-REPOSITORY-NAME/',
+
+  base: '/Gauss-Siedel-Calc/',
+
   build: {
     rollupOptions: {
       output: {
